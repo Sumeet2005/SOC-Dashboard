@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOC Metrics Dashboard</title>
+    <link rel="stylesheet" href="/static/dashboard.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SOC Metrics Dashboard</h1>
+            <div class="last-updated">Last Updated: <span id="lastUpdated">Loading...</span></div>
+        </header>
+
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <h3>Total Alerts</h3>
+                <div class="metric-value" id="totalAlerts">-</div>
+            </div>
+            <div class="metric-card">
+                <h3>Resolved Alerts</h3>
+                <div class="metric-value" id="resolvedAlerts">-</div>
+            </div>
+            <div class="metric-card">
+                <h3>Pending Alerts</h3>
+                <div class="metric-value" id="pendingAlerts">-</div>
+            </div>
+            <div class="metric-card">
+                <h3>Mean Response Time</h3>
+                <div class="metric-value" id="responseTime">-</div>
+            </div>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="chart-container">
+                <h3>Detection Rate</h3>
+                <canvas id="detectionChart"></canvas>
+            </div>
+            
+            <div class="workflow-status">
+                <h3>Workflow Status</h3>
+                <div id="workflowList">Loading...</div>
+            </div>
+        </div>
+
+        <div class="alerts-section">
+            <h3>Recent Alerts</h3>
+            <div id="alertsList">Loading...</div>
+        </div>
+    </div>
+
+    <script src="/static/dashboard.js"></script>
+</body>
+</html>
